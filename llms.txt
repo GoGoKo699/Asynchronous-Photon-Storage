@@ -1,0 +1,17 @@
+# Asynchronous Photon Storage
+
+> A single photon carries a fixed qudit through a common, unknown time shift. The receiver freezes its passive memory at a fixed deadline. Count erasures on every trial.
+
+## Read by question
+
+- [Result](README.md) gives a qubit comparison and both limiting laws.
+- [What is being optimized?](science/model.md) specifies all resources, input promises, order of limits and reference overlap.
+- [Why can catching the photon fail to preserve the qubit?](science/example.md) proves the unrestricted two-bin bound and describes a finite path receiver.
+- [Can time-varying writing improve the limit?](science/converse.md) derives the determinant constraint, spectral bound and one-port penalty.
+- [How do I set the cavities?](science/cascade.md) gives grid spacing, energy linewidths, guard and residual phase bounds.
+- [What can the decoder access?](science/decoding.md) distinguishes free release as an isometry from the inaccessible escaped field.
+- [How do I check the numbers?](verification/README.md) explains the certificates in [check.py](verification/check.py).
+- [How do I study the proof?](learning/README.md) introduces the tutorial and [milestones](learning/MILESTONES.md).
+- [What was known?](references/RELATED_WORK.md) links the primary sources and the [bibliography](references/references.bib).
+
+Keep common timing, fixed envelopes, the total coupling across paths and the alignment assumption explicit. Separate unconditional fidelity from capture probability, a whole-field relaxation from a realizable memory, and a limiting optimum from an achieved finite score.

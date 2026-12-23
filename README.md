@@ -1,0 +1,48 @@
+# Asynchronous Photon Storage
+
+**Can a receiver preserve a photon’s qubit without knowing when it arrived?**
+
+A photon in an early time bin can look exactly like a later-bin photon sent sooner. A second aligned optical path changes the problem. Both path amplitudes experience the same delay, so their relative phase can survive even if the memory never identifies the arrival time.
+
+## A four-duration test
+
+Encode a single photon in two adjacent time bins or in two aligned paths. Each basis pulse is rectangular and lasts one unit of time. The shift can be anywhere from zero to four pulse durations. The score is the worst-case overlap with a maximally entangled reference. Losing the photon counts as an erasure.
+
+| Encoding | Access | Entanglement fidelity |
+| --- | --- | --- |
+| Two time bins | Even the entire incident field | At most **57.208%** |
+| Two aligned paths | 20 fixed cavities per path | Above **93.112%** |
+
+The [finite result](science/example.md) compares an upper bound with a concrete receiver. Allow 40 memory modes and a total energy linewidth of 50 per pulse duration. The path receiver uses all 40 modes and a summed linewidth of 40. The temporal upper bound holds even if the receiver gets unlimited storage.
+
+## The long-window law
+
+Let $`T`$ be the arrival uncertainty, $`n/T\to c`$ the number of memory modes per unit time and $`\Gamma`$ the total energy linewidth available across all ports. The receiver starts in vacuum, writes passively and isolates its memory at time zero. It gets no timing reference for the incoming signal.
+
+For a fixed code of dimension $`d`$ let $`g`$ be the average spectral energy density of its basis states. The [allocation rule](science/converse.md#solve-the-spectral-allocation) selects the highest-energy frequencies and spends more coupling where the signal is strongest. Denote the resulting capture score by $`W`$.
+
+| Encoding | Optimal capture | Optimal entanglement fidelity |
+| --- | --- | --- |
+| Temporal modes on one port | $`W(g;c,\Gamma)`$ | $`W(g;c,\Gamma)/d`$ |
+| Common pulse on aligned paths | $`W(g;c/d,\Gamma/d)`$ | Same as capture |
+
+These are limiting worst-case values as $`T\to\infty`$. A [fixed cascade](science/cascade.md) of resonators attains them with a single scheduled switch. Predetermined time-varying controls cannot improve the limits. For temporal modes even a decoder that measures and prepares a fresh state can attain the limiting fidelity. With aligned paths, the [decoder](science/decoding.md) retains the qudit exactly on capture.
+
+The result assumes ideal passive dynamics, fixed codewords, known relative path phases and unrestricted decoding of the stored register. Path alignment is an extra physical resource. The example gives no guarantee under uncontrolled path drift or internal loss.
+
+## Read and reproduce
+
+- [Scientific account](science/README.md) covers the model, proofs and scope.
+- [Learning guide](learning/README.md) connects a quantum optics tutorial to the [30 milestones](learning/MILESTONES.md).
+- [Related work](references/RELATED_WORK.md) compares pulse matching, spectral allocation and reference frames.
+- [Verification](verification/README.md) explains the exact finite certificates and optional numerical table.
+
+Run the standard-library checks with Python 3.10 or later.
+
+```sh
+python3 verification/check.py
+```
+
+## Purpose
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
