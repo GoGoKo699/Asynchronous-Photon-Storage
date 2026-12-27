@@ -59,4 +59,29 @@ Suppose a receiver catches every photon but measures the logical label and prepa
 
 The project asks how close **any** receiver comes to the target, with every loss counted. The [upper bound](../science/converse.md) derives the joint mode and coupling cost, then tracks the single input direction at each frequency. The [construction](../science/cascade.md) realizes the resulting spectral allocation. The [decoder analysis](../science/decoding.md) explains why aligned paths can protect a full qudit and why a frequency measurement can attain the lower temporal score. These steps extend beyond the tutorial's steady-state response.
 
-Finish with the [finite comparison](../science/example.md) and [reproducible checks](../verification/README.md). The bounds there use a window only four pulse durations long and count the modes on both paths together.
+The [finite comparison](../science/example.md) uses a window only four pulse durations long and counts the modes on both paths together.
+
+## One delay across two frequencies
+
+Apply the tutorial's Eq. (169) separately to the path amplitudes. A displacement by $`s_j`$ contributes $`e^{i\omega s_j}`$ before the common response. Once the common factor is removed, two paths have relative phase $`e^{i\omega\delta}`$ with $`\delta=s_2-s_1`$. An unknown delay can give an unknown phase at one frequency. What changes if the same delay has to explain two frequencies?
+
+Try this small game. Let $`-1\le\delta\le1`$. Choose either $`\omega=\pi/2`$ or $`\omega=\pi`$, possibly at random, and a qubit recovery channel for each choice. The adversary knows the strategy and picks one delay before the choice is realized. Take capture to be certain. This isolates the phase correction problem. The two frequencies in the game are mathematical probes, separate from the continuous, normalizable optical waveforms.
+
+**Start with a decoder.** Use the lower frequency with probability $`2/3`$ and leave the qubit alone. Otherwise use the higher frequency and change the sign of its second path. Write $`x=\cos(\pi\delta/2)`$. The Bell overlaps of the two actions are $`(1+x)/2`$ and $`1-x^2`$. The result is
+
+```math
+\frac23+\frac{x(1-x)}3,\qquad 0\le x\le1.
+```
+
+At $`x=1/2`$ the score is $`3/4`$. Both endpoints lower it to $`2/3`$. A good intermediate delay can hide the worst case.
+
+**Test any decoder.** Give equal probability to delays $`-1,0,1`$. The mean phase is $`1/3`$ at the lower frequency and $`-1/3`$ at the higher one. Each channel is a mixture of identity and a sign flip with weights $`2/3`$ and $`1/3`$ in some order. No recovery can score above $`2/3`$ on average. Indeed the two Bell inputs are orthogonal and their projectors sum to at most identity. For a trace-preserving qubit recovery $`\mathcal R`$ their recovered overlaps sum to at most
+
+```math
+\langle\Phi| I\otimes\mathcal R(I)|\Phi\rangle
+=\mathrm{Tr}(\mathcal R(I))/2=1 .
+```
+
+Giving the adversary a different distribution at each frequency would let it choose equal signs of unit delay for the lower frequency and equal signs of half a unit for the higher one. Both mean phases would vanish and the prediction would be only $`1/2`$.
+
+The [continuous theorem](../science/skew.md#one-array-for-the-entire-cube) uses the same idea. It also has to pay for opening each band and for writing the photon into the register. Follow the [half-pulse calculation](../science/skew-example.md) and run the [checks](../verification/README.md#differential-delay) to compare the design for capture with the design for entanglement.

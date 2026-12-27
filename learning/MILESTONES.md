@@ -1,6 +1,6 @@
 # Thirty milestones for asynchronous photon storage
 
-The first ten milestones connect a single pulse to the complete timing problem. The next twenty trace the upper bound, construct a receiver that meets it, and test the difference between two physical encodings. The second phase is longer because an energy calculation alone cannot establish the quantum claim.
+The first ten milestones connect a single pulse to the complete timing problem. The next twenty trace the upper bound, construct a receiver that meets it, test the difference between two physical encodings and derive the tolerance to differential delays. The second phase is longer because an energy calculation alone cannot establish the quantum claim.
 
 The [reading guide](README.md) connects Zhang and Dong's [*Linear quantum systems: a tutorial*](https://arxiv.org/abs/2205.04080v2) to the project. Section references to the tutorial below use that version. The [scientific account](../science/model.md) supplies the statements and proofs.
 
@@ -62,7 +62,7 @@ Builds on M04 and M07. See [the array design](../science/cascade.md#choose-the-f
 
 ### M10 · What exactly must an asynchronous receiver guarantee?
 
-State the optimization in order. Fix the code, choose the receiver and decoder, then take their least favorable common shift. Explain which quantities scale with the window and why erasures remain in the fidelity. This joins the physical and information constraints.
+State the optimization in order. Fix the code, choose the receiver and decoder, then take their least favorable common shift. For path mismatch, choose the worst vector of extra delays at the same time. Explain which quantities scale with the window and why erasures remain in the fidelity. This joins the physical and information constraints.
 
 Builds on M03, M05, M08 and M09. See [the storage law](../science/model.md#the-storage-law).
 
@@ -164,26 +164,26 @@ Divide both resources across identical receivers. Factor the stored vector into 
 
 Builds on M03, M08, M13 and M24. See [path decoding](../science/decoding.md#decode-a-common-pulse-on-aligned-paths).
 
-### M27 · How strong is an ideal decoder for two time bins?
+### M27 · Can a finite path receiver beat an ideal two-bin decoder?
 
-Give it the entire photon. Bound the five adjacent-slot overlaps by the norms of the decoder components, reduce the optimization by reflection symmetry, and explain why tracing out fractional time covers continuous shifts.
+Give the two-bin decoder the whole photon. Reduce the five adjacent pairs in six slots using reflection symmetry and trace out fractional time to handle continuous shifts. For the path receiver locate the worst rectangular pulse and bound the integrated exponential with a series remainder. Compare the 40-mode result with the separate growing-window calculation.
 
-Builds on M02, M08 and M15. See [the six-slot construction](../science/example.md#give-the-temporal-decoder-the-whole-photon).
+Builds on M02, M15, M19, M25 and M26. See [the finite comparison](../science/example.md) and [the integer certificate](../verification/README.md#a-finite-witness-with-integer-arithmetic).
 
-### M28 · Can a small path receiver beat that ideal decoder?
+### M28 · How does differential delay change the phase correction?
 
-Locate the least favorable rectangular pulse and express the stored norm by an integrated matrix exponential. Explain how a series remainder certifies a strict separation using 40 modes. Compare a physical lower bound with a relaxed upper bound.
+For two paths, predict the worst overlap if one delay acts on both frequencies in the worked exercise. For more paths, diagonalize the phase Gram matrix of a permutation-invariant offset law. Use the two eigenspaces to derive the two correction scores and explain why negative correlation matters.
 
-Builds on M19, M26 and M27. See [the finite receiver](../science/example.md#build-the-path-receiver) and [the integer certificate](../verification/README.md#a-finite-witness-with-integer-arithmetic).
+Builds on M07, M14, M25 and M26. See [the two-frequency game](README.md#one-delay-across-two-frequencies) and [the recovery bound](../science/skew.md#why-arbitrary-joint-decoding-obeys-the-bound).
 
-### M29 · Does the difference persist for long windows?
+### M29 · Can one array work against every delay vector?
 
-Show that both box codes have the same spectral density. Bound its tail outside the chosen band, charge both paths and compare the resulting fidelity with the temporal ceiling. Explain why a finite simulation cannot establish that limit.
+Show how separating the attainable mean scores from the region where every design falls short yields a mixture of designs. Show why averaging strengths can overuse bandwidth, then subdivide frequency bands to preserve both budgets. Repeat the decoder comparison when the path axes are unknown and fixed across frequency.
 
-Builds on M16, M25, M26 and M28. See [the growing-window example](../science/example.md#as-the-window-grows).
+Builds on M16, M24 and M28. See [one array for the entire cube](../science/skew.md#one-array-for-the-entire-cube) and [unknown principal axes](../science/skew.md#unknown-principal-axes).
 
-### M30 · What can a photon memory promise without a timestamp?
+### M30 · How much alignment does the quantum advantage require?
 
-Reconstruct both rows of the storage law and the finite example. Explain why a fixed receiver can match the best predetermined controls while encoding still determines recoverable entanglement. Identify what changes if a timestamp is supplied, the paths drift, or the code grows with the window. Those cases require separate analysis.
+Reconstruct the storage law for common shifts, then prove the half-pulse benchmark with the new linewidth allocation. Bound the measure-and-prepare score for known paths. At large skew, rescale the central band and identify the coupling cost that enters the leading coefficient. Explain why arbitrary carrier phases and delays growing with the window require separate treatment.
 
-Builds on M10, M17, M24–M26 and M29. Return to [the theorem](../science/model.md#the-storage-law), [the example](../science/example.md) and [the comparison with prior work](../references/RELATED_WORK.md).
+Builds on M10, M17, M26–M29. Compare [the original theorem](../science/model.md#the-storage-law), [the square pulse under skew](../science/skew-example.md), [the checks](../verification/README.md#differential-delay) and [related work](../references/RELATED_WORK.md).

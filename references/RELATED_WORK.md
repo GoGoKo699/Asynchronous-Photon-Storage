@@ -26,4 +26,10 @@ This identity concerns the objective. The Gaussian sampler uses coding and a mea
 
 Time translations on the real line have no normalized uniform prior. Our [finite-circle comparison](../science/converse.md#a-second-bound-for-a-temporal-qudit) uses compact pulses and bounds the extra interval explicitly. The full proof uses Plancherel, the write resources and a [decoder](../science/decoding.md) that attains the worst-case bound. The [four-duration example](../science/example.md) instead solves a finite adjacent-slot problem and then restores every fractional shift.
 
+## Differential delay and the path basis
+
+[Brodsky, George, Antonelli and Shtaif](https://arxiv.org/abs/1011.5928) relate polarization concurrence to the temporal overlap of an entangled photon pair subject to differential group delay in one fiber. They also measure how the pump and channel bandwidths affect tolerance to that delay. [Antonelli, Shtaif and Brodsky](https://arxiv.org/abs/1101.5417) analyze two paths through dispersive fibers, including how the principal states of polarization affect the survival of entanglement. Their first-order model of splitting into orthogonal components with different delays motivates the fixed-axis transfer considered here.
+
+Our [differential-delay model](../science/skew.md) stores one photon entangled with a reference. The decoder can use frequency in the retained memory. A single unknown vector of group delays acts across that frequency range, and carrier phases are calibrated. The minimax law optimizes the unconditional overlap over passive receivers with a deadline, a total linewidth and a mode count. The [unknown-axes extension](../science/skew.md#unknown-principal-axes) allows a fixed conjugation of the group delays. The [square-pulse calculation](../science/skew-example.md) compares allocations for capture and recovery and gives the leading advantage over a measure-and-prepare receiver at large skew in the known basis.
+
 These comparisons delimit the claimed result. They do not establish exhaustive priority or performance for noisy implementations.
