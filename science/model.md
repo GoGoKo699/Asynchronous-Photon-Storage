@@ -90,3 +90,7 @@ The first constraint limits how much spectrum can be served. The second limits h
 Both values can be approached with fixed cavity arrays followed by one scheduled switch. With $`d=1`$ the two tasks reduce to storing a known pulse of unknown timing. Unobserved random choices of design cannot beat the bounds because the same arrival average bounds every design.
 
 The [upper bound](converse.md) covers predetermined time-dependent controls. The [cascade](cascade.md) and [decoder](decoding.md) prove attainability. The [example](example.md) gives a finite comparison. No hardware loss, detuning tolerance, circuit cost for decoding, or fidelity for a growing family of waveforms is included.
+
+## Relaxing the common shift on paths
+
+For a fixed $`D\ge0`$, replace $`e_j f(t+\tau)`$ by $`e_j f(t+\tau+s_j)`$ with $`s\in[0,D]^d`$ unknown. Keep relative carrier phases calibrated. The worst case now ranges over both $`\tau`$ and $`s`$, with the same vector $`s`$ at every frequency. The [differential-delay theorem](skew.md) derives the optimal score for known paths and a second formula for unknown principal axes. The two rows above describe the original common-shift problem. The [half-pulse example](skew-example.md) shows why capture alone can overstate the recoverable entanglement even for distinct paths.

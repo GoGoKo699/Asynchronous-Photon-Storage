@@ -92,3 +92,7 @@ F_e(\tau)\ge
 ```
 
 On passage to the limit the [converse](converse.md) gives the matching value $`W(|F|^2;c/d,\Gamma/d)`$. Common arrival, matched arrays and a stable relative path phase are all used in this factorization. The [two-bin example](example.md) compares the two encodings with identical total budgets.
+
+## When the paths do not share a waveform at the switch
+
+With distinct offsets $`s_j`$ the internal factor becomes $`a_{\tau+s_j}`$ and can reveal the path. The [differential-delay decoder](skew.md#two-possible-path-corrections) resolves the frequency of the gated release jointly across the paths. It retains the path system and chooses a phase correction using this one outcome. No arrival record or access to the escaped field is required.
