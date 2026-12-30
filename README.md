@@ -46,6 +46,10 @@ At half a pulse the receiver still beats the separable ceiling of 0.5 even when 
 
 The model assumes ideal passive dynamics, fixed codewords, calibrated relative carrier phases and unrestricted decoding of the stored register. Arbitrary phase drift can erase the advantage. Internal loss and a delay bound growing together with the arrival window are outside the guarantees.
 
+## A pulse whose two halves cancel
+
+Changing the sign of half a rectangular pulse makes its time integral zero. At large differential delay the coherent advantage then falls exponentially fast, even with the best passive writer and joint decoder. The ordinary box loses that advantage only as the inverse delay. [Proof and example](science/zero-area.md)
+
 ## Read and reproduce
 
 - [Scientific account](science/README.md) covers the model, proofs and scope.

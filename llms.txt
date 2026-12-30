@@ -17,3 +17,9 @@
 - [What was known?](references/RELATED_WORK.md) links the primary sources and the [bibliography](references/references.bib).
 
 Keep fixed envelopes, total coupling and calibrated carrier phases explicit. Distinguish common timing from per-path skew. Maximize the worst score against one offset vector across all frequencies. Take the long-window limit before increasing skew. Separate unconditional fidelity from capture probability, a whole-field relaxation from a realizable memory, and a limiting optimum from an achieved finite score.
+
+## A pulse whose two halves cancel
+
+[Result, assumptions and limitations](science/zero-area.md) · [Worked question](learning/README.md) · [Finite check](verification/check_zero_area.py)
+
+Integrate the two halves of the proposed envelope before squaring. Why can the optimizer stop spending coupling near the carrier? Compare with adding the two powers after a measurement that identifies the half.

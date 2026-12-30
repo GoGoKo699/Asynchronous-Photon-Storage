@@ -85,3 +85,9 @@ At $`x=1/2`$ the score is $`3/4`$. Both endpoints lower it to $`2/3`$. A good in
 Giving the adversary a different distribution at each frequency would let it choose equal signs of unit delay for the lower frequency and equal signs of half a unit for the higher one. Both mean phases would vanish and the prediction would be only $`1/2`$.
 
 The [continuous theorem](../science/skew.md#one-array-for-the-entire-cube) uses the same idea. It also has to pay for opening each band and for writing the photon into the register. Follow the [half-pulse calculation](../science/skew-example.md) and run the [checks](../verification/README.md#differential-delay) to compare the design for capture with the design for entanglement.
+
+## A pulse whose two halves cancel
+
+Integrate the two halves of the proposed envelope before squaring. Why can the optimizer stop spending coupling near the carrier? Compare with adding the two powers after a measurement that identifies the half.
+
+[Work through the argument](../science/zero-area.md) · [Check a finite case](../verification/check_zero_area.py)
