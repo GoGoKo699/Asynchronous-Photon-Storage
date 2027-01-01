@@ -148,3 +148,9 @@ python3 verification/skew.py
 These are floating-point regression tests. The proof identifies the entire band, including the continuous tail beyond the grid, and certifies the strict advantage over one half analytically.
 
 **Large skew.** Use independent uniform offsets in dimension two. With this law fixed, compute the value of the spectral allocation and subtract the measure-and-prepare baseline. Multiplying the difference by $`D`$ gives approximately 0.47434, 0.48269 and 0.48478 at $`D=16,64,256`$. The script sorts through $`3\pi`$ using 32,768 points per $`\pi`$. Independently, midpoint integration of the [coefficient functional](../science/skew-example.md#the-large-skew-limit) through $`512\pi`$ gives about 0.48528 for this law. The omitted tail of that integral is at most $`2/(512\pi^2)`$ by the squared-sinc bound. The quadrature error is separate. This comparison checks the scaling and the coupling price for one feasible prior. The coefficient $`C_2`$ is a minimum over laws and can be smaller.
+
+## A power law at the coupling price
+
+[Proof](../science/cusp.md)
+
+Run `python3 verification/check_cusp.py` from the repository root using Python 3.10 or later. The test integrates the exact water-price surplus on a linear cusp with uniform jitter and checks the sixth-power law against the incorrect width-only prediction. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

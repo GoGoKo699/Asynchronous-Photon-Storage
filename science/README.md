@@ -25,3 +25,7 @@ The upper bounds apply to every receiver in the [stated class](model.md#receiver
 The relevant resource for quantum information is the dimension that remains distinguishable **at a common frequency**. A single spatial port supplies one amplitude there. Aligned paths supply a vector. Unequal arrival times rotate the components by frequency-dependent phases. The receiver can still exploit the fact that each delay is shared across all frequencies. The reference-frame interpretation and the classical counterpart of the allocation are described in [related work](../references/RELATED_WORK.md).
 
 [Project overview](../README.md) · [Learning guide](../learning/README.md)
+
+## [A power law at the coupling price](cusp.md)
+
+For spare modes at a price-level spectral cusp of order α between zero and two, the storage advantage decays as a power of the delay bound with exponent 2(2α+1)/(2−α).

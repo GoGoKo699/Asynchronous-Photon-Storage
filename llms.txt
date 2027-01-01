@@ -26,3 +26,7 @@ Integrate the two halves of the proposed envelope before squaring. Why can the o
 
 With spare modes, the coupling price separates exponential decay of the path-storage advantage from inverse-skew decay, including a quadratic contact case.
 https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/main/science/spectral-threshold.md
+
+A power law at the coupling price
+For spare modes at a price-level spectral cusp of order α between zero and two, the storage advantage decays as a power of the delay bound with exponent 2(2α+1)/(2−α).
+Read science/cusp.md for the proof, learning/README.md for the exercise and verification/README.md for the check.
