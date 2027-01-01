@@ -91,3 +91,13 @@ The [continuous theorem](../science/skew.md#one-array-for-the-entire-cube) uses 
 Integrate the two halves of the proposed envelope before squaring. Why can the optimizer stop spending coupling near the carrier? Compare with adding the two powers after a measurement that identifies the half.
 
 [Work through the argument](../science/zero-area.md) · [Check a finite case](../verification/check_zero_area.py)
+
+<a name="cusp"></a>
+
+## A power law at the coupling price
+
+The intensity rises linearly from the price at the origin. If the skew bound doubles, what changes in the active frequency interval and in the integrated advantage?
+
+**Solution.** The interval width and the typical excess intensity both shrink by a factor of four at the level of scaling. The local objective is quadratic in excess intensity. The integrated advantage therefore has sixth-power decay in skew.
+
+[Full argument](../science/cusp.md) · [Check the calculation](../verification/check_cusp.py)

@@ -72,6 +72,12 @@ python3 verification/check.py
 python3 verification/skew.py
 ```
 
+## A power law at the coupling price
+
+For spare modes at a price-level spectral cusp of order α between zero and two, the storage advantage decays as a power of the delay bound with exponent 2(2α+1)/(2−α).
+
+[Derivation and scope](science/cusp.md) · [Worked example](learning/README.md#cusp) · [Finite check](verification/check_cusp.py)
+
 ## Purpose
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
