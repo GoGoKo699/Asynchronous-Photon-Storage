@@ -23,3 +23,6 @@ Keep fixed envelopes, total coupling and calibrated carrier phases explicit. Dis
 [Result, assumptions and limitations](science/zero-area.md) · [Worked question](learning/README.md) · [Finite check](verification/check_zero_area.py)
 
 Integrate the two halves of the proposed envelope before squaring. Why can the optimizer stop spending coupling near the carrier? Compare with adding the two powers after a measurement that identifies the half.
+
+With spare modes, the coupling price separates exponential decay of the path-storage advantage from inverse-skew decay, including a quadratic contact case.
+https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/main/science/spectral-threshold.md

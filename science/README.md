@@ -2,6 +2,12 @@
 
 Start with the [four-duration comparison](example.md) for a concrete distinction. At the same shift, two adjacent bins are perfectly distinguishable. Across shifts, the two logical alternatives can become identical. A receiver judged by photon counts can miss this ambiguity completely.
 
+## When does the storage advantage decay exponentially?
+
+With spare modes, the coupling price separates exponential decay of the path-storage advantage from inverse-skew decay, including a quadratic contact case.
+
+[Read the argument](spectral-threshold.md) · [Check the example](../verification/check_spectral_threshold.py)
+
 ## Follow the proof
 
 1. [Model and theorem](model.md) defines a deadline, a fixed code and a total coupling budget. The reference qudit makes coherence observable.

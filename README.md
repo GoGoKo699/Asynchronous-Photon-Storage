@@ -6,6 +6,14 @@ A photon in an early time bin can look exactly like a later-bin photon sent soon
 
 **How closely must the paths be synchronized?** In the long-window limit for known paths with calibrated carrier phases, any fixed bound on the difference in arrival times leaves a strict advantage over measuring the photon and preparing a new state. For unit rectangular pulses we find how the advantage falls as timing uncertainty grows.
 
+## When does the storage advantage decay exponentially?
+
+With spare modes, the coupling price separates exponential decay of the path-storage advantage from inverse-skew decay, including a quadratic contact case.
+
+[Read the argument](science/spectral-threshold.md) · [Check the example](verification/check_spectral_threshold.py)
+
+Run `python3 verification/check_spectral_threshold.py` from the repository root.
+
 ## A four-duration test
 
 Encode a single photon in two adjacent time bins or in two aligned paths. Each basis pulse is rectangular and lasts one unit of time. The shift can be anywhere from zero to four pulse durations. The score is the worst-case overlap with a maximally entangled reference. Losing the photon counts as an erasure.
